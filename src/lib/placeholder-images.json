@@ -1,0 +1,118 @@
+{
+  "placeholderImages": [
+    {
+      "id": "avatar1",
+      "description": "A placeholder for user avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3ODg5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar2",
+      "description": "A placeholder for user avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3ODg5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar3",
+      "description": "A placeholder for user avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3ODg5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar4",
+      "description": "A placeholder for user avatar 4",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg3ODg5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar5",
+      "description": "A placeholder for user avatar 5",
+      "imageUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=500&h=500&fit=crop",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "avatar6",
+      "description": "A placeholder for user avatar 6",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&h=500&fit=crop",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "room-avatar-1",
+      "description": "Room avatar - Cinema projector",
+      "imageUrl": "https://images.unsplash.com/photo-1646687109054-10a47422dbdd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaW5lbWElMjBwcm9qZWN0b3J8ZW58MHx8fHwxNzU5Njg5MTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cinema projector"
+    },
+    {
+      "id": "room-avatar-2",
+      "description": "Room avatar - Popcorn",
+      "imageUrl": "https://images.unsplash.com/photo-1711394918587-b54111384ab7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb3Bjb3JuJTIwY2luZW1hdGljfGVufDB8fHx8MTc1OTY4OTE0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "popcorn cinematic"
+    },
+    {
+      "id": "room-avatar-3",
+      "description": "Room avatar - 3D glasses",
+      "imageUrl": "https://images.unsplash.com/photo-1554128655-161219374d63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHwzZCUyMGdsYXNzZXN8ZW58MHx8fHwxNzU5NjY2MDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "3d glasses"
+    },
+    {
+      "id": "room-avatar-4",
+      "description": "Room avatar - Film reel",
+      "imageUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWxtJTIwcmVlbHxlbnwwfHx8fDE3NTk2ODkxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "film reel"
+    },
+    {
+      "id": "room-avatar-5",
+      "description": "Room avatar - Clapperboard",
+      "imageUrl": "https://images.unsplash.com/photo-1682130301125-5b63bbf93241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3ZpZSUyMGNsYXBwZXJib2FyZHxlbnwwfHx8fDE3NTk2ODkxNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie clapperboard"
+    },
+    {
+      "id": "room-avatar-6",
+      "description": "Room avatar - Ticket stub",
+      "imageUrl": "https://images.unsplash.com/photo-1611550082883-a65b37a8ea89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3ZpZSUyMHRpY2tldHxlbnwwfHx8fDE3NTk2MzIwNDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie ticket"
+    },
+    {
+      "id": "room-bg-1",
+      "description": "New Background 1",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/283026394.jpg",
+      "imageHint": "night sky"
+    },
+    {
+      "id": "room-bg-2",
+      "description": "New Background 2",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/126988533.jpg",
+      "imageHint": "dark alley"
+    },
+    {
+      "id": "room-bg-3",
+      "description": "New Background 3",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/119227575.jpg",
+      "imageHint": "couple anime"
+    },
+    {
+      "id": "room-bg-4",
+      "description": "New Background 4",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/618241930.jpg",
+      "imageHint": "city night"
+    },
+    {
+      "id": "room-bg-5",
+      "description": "New Background 5",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/409216609.jpg",
+      "imageHint": "rainy window"
+    },
+    {
+      "id": "room-bg-6",
+      "description": "New Background 6",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/147815412.jpg",
+      "imageHint": "cat silhouette"
+    },
+    {
+      "id": "room-bg-7",
+      "description": "New Background 7",
+      "imageUrl": "https://www2.0zz0.com/2025/10/08/14/747252587.jpg",
+      "imageHint": "night city"
+    }
+  ]
+}
